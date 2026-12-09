@@ -264,7 +264,7 @@ function AlternativeJoin({ isMobile }) {
           After submitting payment, gain VIP access via:
         </div>
         <div style={{ display: 'flex', gap: '10px', flexWrap: 'wrap' }}>
-          <a href="https://wa.me/0000000000" target="_blank" rel="noreferrer" style={{
+          <a href="https://wa.me/03067201856" target="_blank" rel="noreferrer" style={{
             display: 'inline-flex', alignItems: 'center', gap: '8px',
             padding: '10px 20px', borderRadius: '10px',
             fontFamily: 'Inter, sans-serif', fontWeight: 700, fontSize: '0.84rem',
@@ -476,7 +476,7 @@ function Steps() {
         <div style={{ marginTop: '16px', color: '#8A9B8D', fontSize: '0.85rem', lineHeight: 1.9 }}>
           <p style={{ marginBottom: '16px' }}>After completing Steps 1 & 2, submit your details to gain VIP access via either:</p>
           <div style={{ display: 'flex', gap: '10px', flexWrap: 'wrap' }}>
-            <a href="https://wa.me/00000000" target="_blank" rel="noreferrer" style={{
+            <a href="https://wa.me/03067201856" target="_blank" rel="noreferrer" style={{
               display: 'inline-flex', alignItems: 'center', gap: '8px',
               padding: '10px 20px', borderRadius: '10px',
               fontFamily: 'Inter, sans-serif', fontWeight: 700, fontSize: '0.84rem',
@@ -568,7 +568,7 @@ function Steps() {
             <div style={{ fontFamily: 'Montserrat, sans-serif', fontWeight: 700, fontSize: '1rem', color: '#fff', marginBottom: '4px' }}>Need help?</div>
             <div style={{ fontSize: '0.84rem', color: '#8A9B8D' }}>Our team helps with referral changes, VIP access and Zoom approval.</div>
           </div>
-          <a href="https://wa.me/0000000" target="_blank" rel="noreferrer" style={{
+          <a href="https://wa.me/03067201856" target="_blank" rel="noreferrer" style={{
             display: 'inline-flex', alignItems: 'center', gap: '8px',
             padding: '12px 24px', borderRadius: '10px',
             fontFamily: 'Inter, sans-serif', fontWeight: 700, fontSize: '0.88rem',
@@ -697,7 +697,7 @@ function SocialLinks() {
     { icon: '🎮', label: 'Discord Server', sub: 'Join 10k+ traders in our live community', handle: 'forexstreet247', href: 'http://discord.gg/forexstreet247', cta: 'Join' },
     { icon: '▶️', label: 'YouTube', sub: 'Watch free live sessions & trade replays', handle: '@wallstreet247', href: 'https://www.youtube.com/@wallstreet247', cta: 'Subscribe' },
     { icon: '💬', label: 'WhatsApp Channel', sub: 'Free market guidance & daily learning', handle: 'Free to join', href: '#', cta: 'Join' },
-    { icon: '🤝', label: 'WhatsApp Support', sub: 'Get help from our team directly', handle: 'Response within 24h', href: 'https://wa.me/00000000', cta: 'Message' },
+    { icon: '🤝', label: 'WhatsApp Support', sub: 'Get help from our team directly', handle: 'Response within 24h', href: 'https://wa.me/03067201856', cta: 'Message' },
   ]
 
   return (

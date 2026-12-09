@@ -48,7 +48,7 @@ export default function Footer() {
                 { label: 'Discord', href: 'http://discord.gg/forexstreet247' },
                 { label: 'Instagram', href: 'http://instagram.com/forexstreet247' },
                 { label: 'YouTube', href: 'https://www.youtube.com/@wallstreet247' },
-                { label: 'WhatsApp', href: 'https://wa.me/00000000' },
+                { label: 'WhatsApp', href: 'https://wa.me/03067201856' },
               ].map(({ label, href }) => (
                 <a
                   key={label}

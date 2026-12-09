@@ -49,7 +49,7 @@ export default function EnrollForm() {
 
     // Open WhatsApp with pre-filled message
     const message = `New Enrollment Request%0A%0AName: ${encodeURIComponent(name)}%0AWhatsApp: ${encodeURIComponent(phone)}%0AService: ${encodeURIComponent(service)}`
-    window.open(`https://wa.me/923172490120?text=${message}`, '_blank')
+    window.open(`https://wa.me/03067201856?text=${message}`, '_blank')
   }
 
   const inputStyle = {
