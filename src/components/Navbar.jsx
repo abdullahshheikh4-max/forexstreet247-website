@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import useWindowSize from '../hooks/useWindowSize'
 
 const scrollTo = (id) => {
   const el = document.getElementById(id)
@@ -9,6 +10,7 @@ const scrollTo = (id) => {
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false)
+  const isMobile = useWindowSize() < 480
 
   useEffect(() => {
     const fn = () => setScrolled(window.scrollY > 40)
@@ -20,7 +22,8 @@ export default function Navbar() {
     <nav style={{
       position: 'fixed', top: '16px', left: '50%', transform: 'translateX(-50%)',
       zIndex: 100, display: 'flex', alignItems: 'center', justifyContent: 'space-between',
-      gap: '24px',
+      gap: isMobile ? '10px' : '24px',
+      width: isMobile ? 'calc(100% - 24px)' : undefined,
       padding: scrolled ? '8px 16px' : '10px 20px',
       borderRadius: '100px',
       background: 'rgba(2,8,4,0.92)',
@@ -39,7 +42,7 @@ export default function Navbar() {
         }}>🐂</div>
         <span style={{
           fontFamily: 'Montserrat, sans-serif', fontWeight: 800,
-          fontSize: '0.82rem', color: '#EEF5EE', letterSpacing: '-0.01em',
+          fontSize: isMobile ? '0.72rem' : '0.82rem', color: '#EEF5EE', letterSpacing: '-0.01em',
           whiteSpace: 'nowrap',
         }}>FOREXSTREET247</span>
       </div>
@@ -48,8 +51,8 @@ export default function Navbar() {
       <button
         onClick={() => scrollTo('steps')}
         style={{
-          color: '#071006', fontSize: '0.82rem',
-          fontWeight: 700, padding: '9px 22px', borderRadius: '10px',
+          color: '#071006', fontSize: isMobile ? '0.74rem' : '0.82rem',
+          fontWeight: 700, padding: isMobile ? '8px 14px' : '9px 22px', borderRadius: '10px',
           background: 'linear-gradient(135deg, #AAFF55 0%, #6EE815 60%, #4FCB0A 100%)',
           border: '1px solid rgba(200,255,140,0.40)',
           boxShadow: '0 2px 12px rgba(82,216,11,0.28)',

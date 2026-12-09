@@ -118,7 +118,7 @@ export default function Feedback() {
           style={{ x, display: 'flex', gap: '16px', width: 'max-content' }}
         >
           {marqueeFeedbacks.map((feedback, index) => (
-            <div key={`${feedback.name}-${index}`} style={{ width: '340px', flexShrink: 0 }}>
+            <div key={`${feedback.name}-${index}`} style={{ width: isMobile ? '280px' : '340px', flexShrink: 0 }}>
               <FeedbackCard {...feedback} />
             </div>
           ))}

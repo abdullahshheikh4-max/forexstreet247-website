@@ -11,7 +11,7 @@ function Ticker() {
   const text = 'Forex Market  •  Analysis  •  Trade Ideas  •  100% Free for Members  •  Daily Live Trading Sessions  •  Education on Live Trading  •  '
   const content = text.repeat(4)
   return (
-    <div style={{ background: 'rgba(8,19,12,0.90)', borderTop: '1px solid rgba(120,245,27,0.10)', borderBottom: '1px solid rgba(120,245,27,0.10)', overflow: 'hidden', padding: '10px 0', marginTop: '100px' }}>
+    <div style={{ background: 'rgba(8,19,12,0.90)', borderTop: '1px solid rgba(120,245,27,0.10)', borderBottom: '1px solid rgba(120,245,27,0.10)', overflow: 'hidden', padding: '10px 0', marginTop: '88px' }}>
       <div style={{
         display: 'inline-block',
         whiteSpace: 'nowrap',
@@ -97,12 +97,12 @@ function Hero() {
           Live Community · 500+ Traders
         </div>
 
-        <div style={{ display: 'grid', gridTemplateColumns: isMobile ? '1fr' : '1fr 1fr', gap: isMobile ? '40px' : '80px', alignItems: 'center' }}>
+        <div style={{ display: 'grid', gridTemplateColumns: isMobile ? 'minmax(0, 1fr)' : '1fr 1fr', gap: isMobile ? '40px' : '80px', alignItems: 'center' }}>
           {/* Left: headline + CTAs */}
           <div>
             <h1 style={{
               fontFamily: 'Montserrat, sans-serif', fontWeight: 800,
-              fontSize: isMobile ? '2.6rem' : 'clamp(2.6rem, 5vw, 4rem)',
+              fontSize: isMobile ? 'clamp(2rem, 9.5vw, 2.6rem)' : 'clamp(2.6rem, 5vw, 4rem)',
               lineHeight: 1.05, letterSpacing: '-0.05em', color: '#fff',
               marginBottom: '18px',
             }}>
@@ -122,7 +122,7 @@ function Hero() {
             </p>
 
             {/* ── FIXED: buttons sit side-by-side, equal width, no wrap ── */}
-            <div style={{ display: 'flex', gap: '12px' }}>
+            <div style={{ display: 'flex', gap: '12px', flexDirection: isMobile ? 'column' : 'row' }}>
               <a
                 href="https://discord.gg/forexstreet247"
                 target="_blank"
@@ -137,7 +137,7 @@ function Hero() {
                   border: '1px solid rgba(210,255,180,0.28)',
                   boxShadow: '0 10px 32px rgba(82,216,11,0.28)',
                   textDecoration: 'none', transition: 'all 0.2s ease',
-                  whiteSpace: 'nowrap',
+                  whiteSpace: isMobile ? 'normal' : 'nowrap', textAlign: 'center',
                 }}
                 onMouseEnter={e => { e.currentTarget.style.transform = 'translateY(-2px)'; e.currentTarget.style.boxShadow = '0 16px 44px rgba(82,216,11,0.42)' }}
                 onMouseLeave={e => { e.currentTarget.style.transform = 'none'; e.currentTarget.style.boxShadow = '0 10px 32px rgba(82,216,11,0.28)' }}
@@ -158,7 +158,7 @@ function Hero() {
                   border: '1px solid rgba(255,222,2,0.4)',
                   boxShadow: '0 10px 32px rgba(255,222,2,0.22)',
                   textDecoration: 'none', transition: 'all 0.2s ease',
-                  whiteSpace: 'nowrap',
+                  whiteSpace: isMobile ? 'normal' : 'nowrap', textAlign: 'center',
                 }}
                 onMouseEnter={e => { e.currentTarget.style.transform = 'translateY(-2px)'; e.currentTarget.style.boxShadow = '0 16px 44px rgba(255,222,2,0.38)' }}
                 onMouseLeave={e => { e.currentTarget.style.transform = 'none'; e.currentTarget.style.boxShadow = '0 10px 32px rgba(255,222,2,0.22)' }}
@@ -173,7 +173,7 @@ function Hero() {
             <div style={{
               background: 'linear-gradient(135deg, rgba(88,220,14,0.07), rgba(120,245,27,0.015))',
               border: '1px solid rgba(120,245,27,0.15)', borderRadius: '20px',
-              padding: '28px',
+              padding: isMobile ? '20px 16px' : '28px',
             }}>
               {/* ── FIXED: consistent label + heading spacing ── */}
               <div style={{ fontSize: '0.65rem', color: '#9CFF4B', fontWeight: 700, letterSpacing: '0.12em', textTransform: 'uppercase', marginBottom: '8px' }}>FREE FOR EVERY MEMBER</div>
